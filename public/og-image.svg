@@ -1,0 +1,21 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A" />
+      <stop offset="1" stop-color="#1F2937" />
+    </linearGradient>
+    <linearGradient id="route" x1="220" y1="460" x2="980" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#818CF8" />
+      <stop offset="1" stop-color="#C7D2FE" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)" />
+  <rect x="60" y="60" width="1080" height="510" rx="28" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)" />
+  <path d="M220 460 C 380 355, 500 370, 640 286 C 760 214, 870 224, 980 190" stroke="url(#route)" stroke-width="8" stroke-linecap="round" />
+  <path d="M220 510 C 390 398, 530 410, 680 318 C 805 242, 905 250, 1010 212" stroke="rgba(199,210,254,0.45)" stroke-width="4" stroke-linecap="round" stroke-dasharray="14 14" />
+  <circle cx="220" cy="460" r="14" fill="#C7D2FE" />
+  <circle cx="640" cy="286" r="14" fill="#A5B4FC" />
+  <circle cx="980" cy="190" r="14" fill="#818CF8" />
+  <text x="120" y="205" fill="#E5E7EB" font-family="Inter, Arial, sans-serif" font-size="68" font-weight="700">imovethings</text>
+  <text x="120" y="255" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="28">Light local moves and deliveries in greater Los Angeles</text>
+</svg>
