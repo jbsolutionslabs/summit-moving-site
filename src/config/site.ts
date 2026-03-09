@@ -12,6 +12,7 @@ export const siteConfig = {
   nav: [
     { label: 'Services', href: '#services' },
     { label: 'Pricing', href: '#pricing' },
+    { label: 'Demo Features', href: '#smart-tools' },
     { label: 'About', href: '#about' },
     { label: 'Service Area', href: '#service-area' },
     { label: 'FAQ', href: '#faq' },

@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { FormEvent } from 'react'
 import { siteConfig } from './config/site'
+import { SmartToolsSuite } from './components/SmartToolsSuite'
 
 type FormState = {
   name: string
@@ -236,6 +237,8 @@ function App() {
             </div>
           </div>
         </section>
+
+        <SmartToolsSuite email={siteConfig.email} />
 
         <section id="about" className="container-shell py-20">
           <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
